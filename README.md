@@ -1,2 +1,2 @@
-# eventsapp
-practice-devsecops
+# eventsappstart
+This is a simple events app
